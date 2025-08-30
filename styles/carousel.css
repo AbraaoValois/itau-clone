@@ -1,0 +1,17 @@
+/* styles/carousel.css */
+.carousel-caption h2 {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--primary-contrast);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+.carousel-caption p {
+  font-size: var(--font-size-lg);
+  color: var(--primary-contrast);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  
+}
+.carousel-item img {
+  max-height: 600px;
+  object-fit: cover;
+}

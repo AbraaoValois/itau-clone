@@ -1,0 +1,19 @@
+/* styles/footer.css */
+.footer-itau {
+  background-color: var(--primary-base-soft);
+  padding: var(--spacing-lg) 0;
+}
+.footer-itau h5 {
+  font-weight: 700;
+  color: var(--neutral-base);
+}
+.footer-itau a {
+  color: var(--neutral-base);
+  font-size: var(--font-size-base);
+}
+.footer-itau a:hover {
+  color: var(--primary-base);
+}
+.social-icon {
+  width: 30px;
+}

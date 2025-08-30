@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abra sua conta no Banco Itaú: Soluções financeiras para você</title>
+  <meta name="description" content="Abra sua conta no Itaú e aproveite ofertas especiais. Renegociação de dívidas, cartão de crédito, empréstimo pessoal e muito mais. Confira!">
+  <link rel="icon" type="image/x-icon" href="https://www.itau.com.br/media/dam/m/39c1bb1de2d2168/original/favicon.ico">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Estilo principal compilado -->
+  <link rel="stylesheet" href="/itau-clone/styles/global.css">
+</head>
+<body>
+  <!-- HEADER -->
+ <!-- HEADER -->
+<header class="idl-menu-fixed">
+  <div class="idl-menu-header container d-flex align-items-center justify-content-between py-3">
+    <!-- Logo -->
+    <h1>
+      <a href="index.html" class="idl-logo">
+        <img src="/itau-clone/assets/img/logo/ITAU_LOGO_HEX_48X48.webp" alt="Itaú" class="logo-img">
+      </a>
+    </h1>
+    <!-- Menu Desktop -->
+    <nav class="idl-navegation d-none d-md-flex">
+      <ul class="idl-navegation-main list-unstyled d-flex gap-4 mb-0">
+        <li class="idl-nav-label nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Para você</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Conta Corrente</a></li>
+            <li><a class="dropdown-item" href="#">Cartão de Crédito</a></li>
+            <li><a class="dropdown-item" href="#">Empréstimos</a></li>
+          </ul>
+        </li>
+        <li class="idl-nav-label nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Para empresas</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Conta PJ</a></li>
+            <li><a class="dropdown-item" href="#">Maquininhas</a></li>
+          </ul>
+        </li>
+        <li class="idl-nav-label nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Ajuda</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Central de Atendimento</a></li>
+            <li><a class="dropdown-item" href="#">FAQ</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <!-- Botões -->
+    <div class="d-flex gap-2">
+      <button class="btn idl-on-brand-button" data-bs-toggle="modal" data-bs-target="#loginModal">+ Acessos</button>
+      <button class="btn idl-more-access-button-zoom">Abra sua conta</button>
+    </div>
+    <!-- Mobile Hamburger -->
+    <button class="idl-hamburguer-btn d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu">
+      <span class="line"></span>
+      <span class="line"></span>
+      <span class="line"></span>
+    </button>
+  </div>
+  <!-- Mobile Menu -->
+  <div class="collapse d-md-none" id="mobileMenu">
+    <ul class="list-unstyled p-3">
+      <li><a href="#" class="text-decoration-none text-dark">Para você</a></li>
+      <li><a href="#" class="text-decoration-none text-dark">Para empresas</a></li>
+      <li><a href="#" class="text-decoration-none text-dark">Ajuda</a></li>
+    </ul>
+  </div>
+</header>
+
+  <!-- CARROSSEL -->
+  <section class="container mt-4">
+    <div id="carouselExample" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="/itau-clone/assets/img/banner/itau-home-640x928.avif" class="d-block w-100" alt="Slide 1">
+          <div class="carousel-caption d-none d-md-block">
+            <h2>Abra sua conta no Itaú</h2>
+            <p>Aproveite ofertas exclusivas e serviços financeiros.</p>
+            <a href="#" class="btn idl-on-brand-button">Saiba mais</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="/itau-clone/assets/img/banner/BM0003544-TAG_site-itau_agosto-2025_mob.avif" class="d-block w-100" alt="Slide 2">
+          <div class="carousel-caption d-none d-md-block">
+            <h2>Renegocie suas dívidas</h2>
+            <p>Parcele em até 24x com condições especiais.</p>
+            <a href="#" class="btn idl-on-brand-button">Renegociar agora</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="/itau-clone/assets/img/banner/Reneg_Rotativo_mobile_640x928.avif" class="d-block w-100" alt="Slide 3">
+          <div class="carousel-caption d-none d-md-block">
+            <h2>Cartão de crédito sem anuidade</h2>
+            <p>Peça o seu e aproveite os benefícios.</p>
+            <a href="#" class="btn idl-on-brand-button">Peça já</a>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="container my-5">
+    <h1 class="text-center mb-4">Resolva as questões do dia a dia</h1>
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body text-center">
+            <img src="/itau-clone/assets/img/icons/conta-corrente.png" alt="Conta Corrente" class="card-icon">
+            <h5 class="card-title">Conta Corrente</h5>
+            <p class="card-text">Abra sua conta digital e gerencie tudo pelo app.</p>
+            <a href="#" class="btn idl-on-brand-button">Abrir conta</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body text-center">
+            <img src="/itau-clone/assets/img/icons/cartao-credito.png" alt="Cartão de Crédito" class="card-icon">
+            <h5 class="card-title">Cartão de Crédito</h5>
+            <p class="card-text">Peça seu cartão sem anuidade e aproveite os benefícios.</p>
+            <a href="#" class="btn idl-on-brand-button">Peça o seu</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body text-center">
+            <img src="/itau-clone/assets/img/icons/emprestimo.png" alt="Empréstimo" class="card-icon">
+            <h5 class="card-title">Empréstimo Pessoal</h5>
+            <p class="card-text">Dinheiro rápido com condições especiais.</p>
+            <a href="#" class="btn idl-on-brand-button">Simular agora</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- MODAL DE LOGIN -->
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="loginModalLabel">Acesse sua conta</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label for="agencia" class="form-label">Agência</label>
+              <input type="text" class="form-control" id="agencia" placeholder="Digite sua agência">
+            </div>
+            <div class="mb-3">
+              < Greenland for="conta" class="form-label">Conta</label>
+              <input type="text" class="form-control" id="conta" placeholder="Digite sua conta">
+            </div>
+            <div class="mb-3">
+              <label for="senha" class="form-label">Senha</label>
+              <input type="password" class="form-control" id="senha" placeholder="Digite sua senha">
+            </div>
+            <button type="submit" class="btn idl-on-brand-button w-100">Entrar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer-itau">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3">
+          <h5 class="mb-3">Para você</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-decoration-none text-dark">Conta Corrente</a></li>
+            <li><a href="#" class="text-decoration-none text-dark">Cartão de Crédito</a></li>
+            <li><a href="#" class="text-decoration-none text-dark">Empréstimos</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="mb-3">Para empresas</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-decoration-none text-dark">Conta PJ</a></li>
+            <li><a href="#" class="text-decoration-none text-dark">Maquininhas</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="mb-3">Ajuda</h5>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-decoration-none text-dark">Central de Atendimento</a></li>
+            <li><a href="#" class="text-decoration-none text-dark">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="mb-3">Siga-nos</h5>
+          <div class="d-flex gap-2">
+            <a href="#"><img src="/itau-clone/assets/img/icons/facebook.png" alt="Facebook" class="social-icon"></a>
+            <a href="#"><img src="/itau-clone/assets/img/icons/instagram.png" alt="Instagram" class="social-icon"></a>
+            <a href="#"><img src="/itau-clone/assets/img/icons/twitter.png" alt="Twitter" class="social-icon"></a>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center mb-0">&copy; 2025 Itaú Unibanco. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

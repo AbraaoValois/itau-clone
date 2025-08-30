@@ -1,0 +1,24 @@
+/* Arquivo: colors.css */
+:root {
+  /* Primary */
+  --primary-base: #FF6200;
+  --primary-base-soft: rgba(255, 98, 0, 0.1);
+  --primary-base-medium: rgba(255, 98, 0, 0.5);
+  --primary-base-strong: rgba(255, 98, 0, 0.8);
+  --primary-variant: #E55800;
+  --primary-contrast: #FFFFFF;
+
+  /* Secondary */
+  --secondary-base: #000066;
+  --secondary-variant: #000D3C;
+  --secondary-contrast: #FFFFFF;
+
+  /* Neutral */
+  --neutral-base: #3B3B3B;
+  --neutral-variant: #000000;
+  --neutral-contrast: #FFFFFF;
+
+  /* Disabled */
+  --disabled-base: #CFD1D3;
+  --disabled-base-soft: rgba(207, 209, 211, 0.1);
+}

@@ -1,0 +1,5 @@
+/* styles/images.css */
+.card-icon {
+  height: 50px;
+  margin-bottom: var(--spacing-md);
+}
