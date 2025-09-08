@@ -1,17 +1,30 @@
 /* styles/carousel.css */
+
+/* Estilos para o texto da legenda do carrossel */
 .carousel-caption h2 {
   font-size: var(--font-size-xl);
   font-weight: 700;
   color: var(--primary-contrast);
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
 }
+
 .carousel-caption p {
   font-size: var(--font-size-lg);
   color: var(--primary-contrast);
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
-  
 }
-.carousel-item img {
-  max-height: 600px;
+
+/* Estilos para as imagens do carrossel para garantir responsividade */
+.carousel-inner .carousel-item img {
+  width: 100%;
+  height: 400px; /* Altura padrão para telas médias/grandes */
   object-fit: cover;
+  object-position: center;
+}
+
+/* Ajusta a altura da imagem para telas de celulares */
+@media (max-width: 767px) {
+  .carousel-inner .carousel-item img {
+    height: 250px; /* Altura ajustada para mobile */
+  }
 }

@@ -3,41 +3,48 @@
   position: sticky;
   top: 0;
   z-index: 1000;
-  background-color: var(--primary-contrast);
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra mais visível */
+  background-color: var(--primary-base, #FF6200) !important;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   min-height: 70px;
 }
 .idl-menu-header {
-  padding: var(--spacing-md) 0; /* Padding vertical */
+  padding: var(--spacing-md) 0;
 }
-.idl-logo .logo-img {
+.idl-logo {
+  display: flex; /* Melhor para alinhamento */
+  align-items: center; /* Centraliza verticalmente o logo */
+}
+
+/* Seletor com maior especificidade para garantir que a imagem seja redimensionada */
+header.idl-menu-fixed .idl-logo .logo-img {
   width: 48px;
-  height: 10px;
-  width: auto; /* Mantém proporção */
-  display: block;
+  height: 48px;
+  object-fit: contain;
+  
 }
+
 .idl-navegation .nav-link {
-  color: var(--neutral-base); /* #3B3B3B */
+  color: var(--neutral-base);
   font-weight: 500;
   font-size: var(--font-size-base);
 }
 .idl-navegation .nav-link:hover {
-  color: var(--primary-base); /* #FF6200 */
+  color: var(--primary-base);
 }
 .idl-hamburguer-btn .line {
   display: block;
   width: 25px;
   height: 3px;
-  background-color: var(--neutral-base); /* #3B3B3B */
+  background-color: var(--neutral-base);
   margin: var(--spacing-sm) 0;
   transition: all 0.3s;
 }
 #mobileMenu a {
-  color: var(--neutral-base); /* #3B3B3B */
+  color: var(--neutral-base);
   font-size: var(--font-size-lg);
   padding: var(--spacing-sm);
   display: block;
 }
 #mobileMenu a:hover {
-  color: var(--primary-base); /* #FF6200 */
+  color: var(--primary-base);
 }

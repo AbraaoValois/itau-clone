@@ -7,6 +7,5 @@
 body {
   font-family: var(--font-family);
   font-size: var(--font-size-base);
-  background-color: #F5F5F5;
   color: var(--neutral-base);
 }

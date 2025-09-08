@@ -1,5 +1,8 @@
 /* styles/images.css */
 .card-icon {
-  height: 50px;
-  margin-bottom: var(--spacing-md);
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin: 0 auto 1rem;
+  display: block;
 }

@@ -1,25 +1,26 @@
+/* global.css */
+
 /* Fonts do Google */
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap");
 
 /* Variáveis e cores */
-@import "styles/colors.css";
 @import "styles/variables.css";
+@import "styles/colors.css";
 
 /* Reset */
 @import "styles/reset.css";
 
 /* Componentes */
-@import "styles/header.css";
-@import "styles/footer.css";
-@import "styles/carousel.css";
-@import "styles/images.css";
 @import "styles/buttons.css";
+@import "styles/images.css";
+@import "styles/header.css";
+@import "styles/carousel.css";
 @import "styles/footer.css";
 
 /* Configurações gerais */
 body {
   font-family: 'Inter', sans-serif;
-  background-color: #f5f5f5;
+  font-size: var(--font-size-base);
   height: initial;
   line-height: 1.5;
   min-height: 100vh;

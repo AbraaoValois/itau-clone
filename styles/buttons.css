@@ -1,0 +1,32 @@
+/* Botão principal de destaque (laranja) */
+.idl-on-brand-button {
+  background-color: var(--primary-base); /* Cor laranja do Itaú */
+  color: var(--primary-contrast); /* Cor do texto, geralmente branco ou claro */
+  border-radius: 4px; /* Bordas levemente arredondadas */
+  padding: 10px 20px;
+  font-weight: 500;
+  border: 1px solid var(--primary-base); /* Borda para evitar deslocamento no hover */
+  transition: all 0.3s ease;
+}
+
+.idl-on-brand-button:hover {
+  background-color: var(--primary-contrast); /* Fundo branco no hover */
+  color: var(--primary-base); /* Texto laranja no hover */
+  border: 1px solid var(--primary-base);
+}
+
+/* Botão secundário ("+ Acessos") */
+.idl-more-access-button-zoom {
+  background-color: transparent; /* Fundo transparente */
+  color: var(--neutral-base); /* Cor do texto, #3B3B3B */
+  border: 1px solid var(--neutral-border); /* Borda cinza clara */
+  border-radius: 4px;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.idl-more-access-button-zoom:hover {
+  background-color: var(--neutral-hover); /* Fundo cinza claro no hover */
+  border: 1px solid var(--neutral-border);
+}
